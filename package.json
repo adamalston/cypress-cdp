@@ -2,16 +2,18 @@
   "name": "cypress-cdp",
   "version": "0.0.0-development",
   "description": "A custom Cypress command to wrap the remote debugger protocol low level command",
-  "main": "src",
+  "main": "dist/index.js",
   "files": [
-    "src"
+    "dist"
   ],
-  "types": "src/index.d.ts",
+  "types": "dist/index.d.ts",
   "scripts": {
-    "test": "cypress run",
+    "build": "tsc --project tsconfig.build.json",
+    "test": "npm run build && cypress run",
     "semantic-release": "semantic-release",
     "badges": "npx -p dependency-version-badge update-badge cypress",
-    "lint": "tsc --project ./cypress/tsconfig.json --noEmit"
+    "lint": "npm run build && tsc --project ./cypress/tsconfig.json --noEmit",
+    "prepack": "npm run build"
   },
   "repository": {
     "type": "git",

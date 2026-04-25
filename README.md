@@ -98,7 +98,7 @@ cy.getCDPNodeId('body').then((nodeId) => {
 
 ## Type definitions
 
-Defined in [src/index.d.ts](./src/index.d.ts) and copied from the original [PR 66237](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/66237). If you want your project to "know" the `cy.CDP` command, include this dependency, for example:
+Generated in [dist/index.d.ts](./dist/index.d.ts) from [src/index.ts](./src/index.ts). The command typings were originally copied from [PR 66237](https://github.com/DefinitelyTyped/DefinitelyTyped/pull/66237). If you want your project to "know" the `cy.CDP` command, include this dependency, for example:
 
 ```json
 {

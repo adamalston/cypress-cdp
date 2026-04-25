@@ -16,5 +16,5 @@
       "dom"
     ] /* Specify a set of bundled library declaration files that describe the target runtime environment. */
   },
-  "include": ["./e2e/**/*.js"]
+  "include": ["./e2e/**/*.js", "./custom-commands.d.ts"]
 }
